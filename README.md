@@ -4,14 +4,22 @@
 
 # Hey, I'm Kalyan!
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=false&width=700&lines=Full+Stack+Developer+%F0%9F%9A%80;Machine+Learning+Projects+%F0%9F%A4%96)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=false&width=700&lines=Senior+Data+Scientist+%F0%9F%93%8A;AI%2FML+Engineer+%F0%9F%A4%96;Generative+AI+%26+RAG+Systems+%E2%9C%A8;Data+Engineering+%F0%9F%97%84%EF%B8%8F)](https://git.io/typing-svg)
 
 ---
 
 ## 👨‍💻 About Me
 
+I'm a **Senior Data Scientist & AI/ML Engineer** with **7+ years** of experience building, deploying and governing production ML systems in highly regulated enterprise environments.
+
+- 🏦 **Risk & fraud modeling** — supervised models (Logistic Regression, XGBoost, LightGBM) evaluated on Gini, KS and AUC-ROC under model risk management standards
+- ✨ **Generative AI & RAG** — retrieval systems with hybrid vector search, cross-encoder re-ranking, groundedness guardrails and LLM evaluation (Ragas, LangSmith)
+- 🩺 **Healthcare ML & clinical NLP** — risk stratification and adherence prediction on real-world evidence data with privacy-safe pipelines
+- 📈 **Forecasting & analytics** — demand forecasting, inventory optimization and cohort analysis from raw transaction data to executive dashboards
+- ⚙️ **MLOps** — experiment tracking, containerized model serving, CI/CD, drift monitoring and automated retraining
+- 🔍 **Explainability & fairness** — SHAP/LIME attribution reports and Fairlearn audits for business and compliance stakeholders
 - 🎓 **M.S. Computer Science**, University of North Texas
-- 📫 **kalyankumar.s@webmailit.org** | Denton, TX
+- 📫 **kalyan.kumar0418@gmail.com**
 
 ---
 
@@ -24,6 +32,9 @@
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel VBA](https://img.shields.io/badge/Excel_VBA-217346?style=for-the-badge)
 
 ### 🤖 Machine Learning
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -67,6 +78,7 @@
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Ray](https://img.shields.io/badge/Ray-028CF0?style=for-the-badge&logo=ray&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge)
 ![Apache Iceberg](https://img.shields.io/badge/Apache_Iceberg-4E8EE9?style=for-the-badge)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
@@ -99,6 +111,7 @@
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
 
 ### 📊 Visualization
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
@@ -121,12 +134,10 @@
 
 | Project | Description | Tech | Results |
 |---------|-------------|------|---------|
-| [🏦 Banking360](https://github.com/Phoenixking-04/FDB-Project) | Secure banking app with auth, transactions & real-time data | React 18, Flask, SQL, REST APIs | 20+ modules, complete CRUD |
 | [🔍 Fraud Detection](https://github.com/Phoenixking-04) | Classification models on financial dataset with feature engineering | Python, Logistic Regression, Decision Trees, Random Forest | High-precision fraud identification |
 | [🧠 Prompt Quality Framework](https://github.com/Phoenixking-04/Prompt-Quality-Assessment-Framework) | Automated AI prompt scoring - UNT Research 2025 | Python, 11 ML Models, GPT-4 | 77.3% accuracy, 83.0% F1 |
 | [🛡️ Fake Review Detection](https://github.com/Phoenixking-04/Fake-Product-Review-Detection) | Flask + 7-model ML ensemble, 90,840 reviews | XGBoost, Flask, JWT, SQLite | XGBoost 92.5% accuracy, AUC 0.927 |
 | [🩺 Breast Cancer ML](https://github.com/Phoenixking-04/Breast-Cancer-Classification) | End-to-end classification pipeline | Scikit-learn, PCA, SVM, KMeans | LR 98.2% accuracy, AUC 0.998 |
-| [🏟️ Sports Booking](https://github.com/Phoenixking-04/SE-Project) | Full-stack Django + React booking platform | Django, React, Stripe, PostgreSQL | 19 apps, 155+ routes, 55 commits |
 
 ---
 
@@ -153,5 +164,5 @@
 
 ## 🤝 Let's Connect!
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalyankumar-sandireddy-792386433)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kalyankumar.s@webmailit.org)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalyan-sandireddy-60203b1a2)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kalyan.kumar0418@gmail.com)
