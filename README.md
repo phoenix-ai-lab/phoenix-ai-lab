@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Phoenixking-04/Phoenixking-04/main/wave.gif" width="30px">
 
-# Hey, I'm Kalyan!
+# Hey there!
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=false&width=700&lines=Senior+Data+Scientist+%F0%9F%93%8A;AI%2FML+Engineer+%F0%9F%A4%96;Generative+AI+%26+RAG+Systems+%E2%9C%A8;Data+Engineering+%F0%9F%97%84%EF%B8%8F)](https://git.io/typing-svg)
 
@@ -19,7 +19,6 @@ I'm a **Senior Data Scientist & AI/ML Engineer** with **7+ years** of experience
 - ⚙️ **MLOps** — experiment tracking, containerized model serving, CI/CD, drift monitoring and automated retraining
 - 🔍 **Explainability & fairness** — SHAP/LIME attribution reports and Fairlearn audits for business and compliance stakeholders
 - 🎓 **M.S. Computer Science**, University of North Texas
-- 📫 **kalyan.kumar0418@gmail.com**
 
 ---
 
@@ -159,10 +158,3 @@ I'm a **Senior Data Scientist & AI/ML Engineer** with **7+ years** of experience
 ## 📈 Contribution Graph
 
 [![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Phoenixking-04&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ff6b35&area=true&hide_border=true)](https://github.com/Phoenixking-04)
-
----
-
-## 🤝 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalyan-sandireddy-60203b1a2)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kalyan.kumar0418@gmail.com)
