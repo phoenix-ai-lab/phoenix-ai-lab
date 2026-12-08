@@ -1,6 +1,6 @@
-[![Profile Views](https://komarev.com/ghpvc/?username=Phoenixking-04&color=0d1117&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Phoenixking-04)
+[![Profile Views](https://komarev.com/ghpvc/?username=phoenix-ai-lab&color=0d1117&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/phoenix-ai-lab)
 
-<img src="https://raw.githubusercontent.com/Phoenixking-04/Phoenixking-04/main/wave.gif" width="30px">
+<img src="https://raw.githubusercontent.com/phoenix-ai-lab/phoenix-ai-lab/main/wave.gif" width="30px">
 
 # Hey there!
 
@@ -133,28 +133,28 @@ I'm a **Senior Data Scientist & AI/ML Engineer** with **7+ years** of experience
 
 | Project | Description | Tech | Results |
 |---------|-------------|------|---------|
-| [🔍 Fraud Detection](https://github.com/Phoenixking-04) | Classification models on financial dataset with feature engineering | Python, Logistic Regression, Decision Trees, Random Forest | High-precision fraud identification |
-| [🧠 Prompt Quality Framework](https://github.com/Phoenixking-04/Prompt-Quality-Assessment-Framework) | Automated AI prompt scoring - UNT Research 2025 | Python, 11 ML Models, GPT-4 | 77.3% accuracy, 83.0% F1 |
-| [🛡️ Fake Review Detection](https://github.com/Phoenixking-04/Fake-Product-Review-Detection) | Flask + 7-model ML ensemble, 90,840 reviews | XGBoost, Flask, JWT, SQLite | XGBoost 92.5% accuracy, AUC 0.927 |
-| [🩺 Breast Cancer ML](https://github.com/Phoenixking-04/Breast-Cancer-Classification) | End-to-end classification pipeline | Scikit-learn, PCA, SVM, KMeans | LR 98.2% accuracy, AUC 0.998 |
+| [🔍 Fraud Detection](https://github.com/phoenix-ai-lab) | Classification models on financial dataset with feature engineering | Python, Logistic Regression, Decision Trees, Random Forest | High-precision fraud identification |
+| [🧠 Prompt Quality Framework](https://github.com/phoenix-ai-lab/Prompt-Quality-Assessment-Framework) | Automated AI prompt scoring - UNT Research 2025 | Python, 11 ML Models, GPT-4 | 77.3% accuracy, 83.0% F1 |
+| [🛡️ Fake Review Detection](https://github.com/phoenix-ai-lab/Fake-Product-Review-Detection) | Flask + 7-model ML ensemble, 90,840 reviews | XGBoost, Flask, JWT, SQLite | XGBoost 92.5% accuracy, AUC 0.927 |
+| [🩺 Breast Cancer ML](https://github.com/phoenix-ai-lab/Breast-Cancer-Classification) | End-to-end classification pipeline | Scikit-learn, PCA, SVM, KMeans | LR 98.2% accuracy, AUC 0.998 |
 
 ---
 
 ## 📊 GitHub Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Phoenixking-04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&rank_icon=github)](https://github.com/Phoenixking-04)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Phoenixking-04&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b35&currStreakLabel=00d4ff)](https://github.com/Phoenixking-04)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=phoenix-ai-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&rank_icon=github)](https://github.com/phoenix-ai-lab)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=phoenix-ai-lab&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b35&currStreakLabel=00d4ff)](https://github.com/phoenix-ai-lab)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Phoenixking-04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff&langs_count=8)](https://github.com/Phoenixking-04)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=phoenix-ai-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff&langs_count=8)](https://github.com/phoenix-ai-lab)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Phoenixking-04&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/Phoenixking-04)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=phoenix-ai-lab&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/phoenix-ai-lab)
 
 ---
 
 ## 📈 Contribution Graph
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Phoenixking-04&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ff6b35&area=true&hide_border=true)](https://github.com/Phoenixking-04)
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=phoenix-ai-lab&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ff6b35&area=true&hide_border=true)](https://github.com/phoenix-ai-lab)
